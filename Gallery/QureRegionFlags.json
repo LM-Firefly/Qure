@@ -1,0 +1,1441 @@
+{
+  "name": "Qure Region Flags",
+  "icons": [
+    {
+      "name": "AC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AC.svg"
+    },
+    {
+      "name": "AD.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AD.svg"
+    },
+    {
+      "name": "AE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AE.svg"
+    },
+    {
+      "name": "AF.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AF.svg"
+    },
+    {
+      "name": "AG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AG.svg"
+    },
+    {
+      "name": "AI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AI.svg"
+    },
+    {
+      "name": "AL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AL.svg"
+    },
+    {
+      "name": "AM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AM.svg"
+    },
+    {
+      "name": "AO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AO.svg"
+    },
+    {
+      "name": "AQ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AQ.svg"
+    },
+    {
+      "name": "AR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AR.svg"
+    },
+    {
+      "name": "AS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AS.svg"
+    },
+    {
+      "name": "AT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AT.svg"
+    },
+    {
+      "name": "AU.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AU.svg"
+    },
+    {
+      "name": "AW.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AW.svg"
+    },
+    {
+      "name": "AX.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AX.svg"
+    },
+    {
+      "name": "AZ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/AZ.svg"
+    },
+    {
+      "name": "BA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BA.svg"
+    },
+    {
+      "name": "BB.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BB.svg"
+    },
+    {
+      "name": "BD.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BD.svg"
+    },
+    {
+      "name": "BE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BE.svg"
+    },
+    {
+      "name": "BF.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BF.svg"
+    },
+    {
+      "name": "BG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BG.svg"
+    },
+    {
+      "name": "BH.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BH.svg"
+    },
+    {
+      "name": "BI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BI.svg"
+    },
+    {
+      "name": "BJ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BJ.svg"
+    },
+    {
+      "name": "BL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BL.svg"
+    },
+    {
+      "name": "BM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BM.svg"
+    },
+    {
+      "name": "BN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BN.svg"
+    },
+    {
+      "name": "BO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BO.svg"
+    },
+    {
+      "name": "BQ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BQ.svg"
+    },
+    {
+      "name": "BR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BR.svg"
+    },
+    {
+      "name": "BS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BS.svg"
+    },
+    {
+      "name": "BT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BT.svg"
+    },
+    {
+      "name": "BV.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BV.svg"
+    },
+    {
+      "name": "BW.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BW.svg"
+    },
+    {
+      "name": "BY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BY.svg"
+    },
+    {
+      "name": "BZ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/BZ.svg"
+    },
+    {
+      "name": "CA-AB.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-AB.svg"
+    },
+    {
+      "name": "CA-BC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-BC.svg"
+    },
+    {
+      "name": "CA-MB.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-MB.svg"
+    },
+    {
+      "name": "CA-NB.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-NB.svg"
+    },
+    {
+      "name": "CA-NL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-NL.svg"
+    },
+    {
+      "name": "CA-NS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-NS.svg"
+    },
+    {
+      "name": "CA-NT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-NT.svg"
+    },
+    {
+      "name": "CA-NU.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-NU.svg"
+    },
+    {
+      "name": "CA-ON.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-ON.svg"
+    },
+    {
+      "name": "CA-PE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-PE.svg"
+    },
+    {
+      "name": "CA-QC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-QC.svg"
+    },
+    {
+      "name": "CA-SK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-SK.svg"
+    },
+    {
+      "name": "CA-YT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA-YT.svg"
+    },
+    {
+      "name": "CA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CA.svg"
+    },
+    {
+      "name": "CC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CC.svg"
+    },
+    {
+      "name": "CD.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CD.svg"
+    },
+    {
+      "name": "CF.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CF.svg"
+    },
+    {
+      "name": "CG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CG.svg"
+    },
+    {
+      "name": "CH.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CH.svg"
+    },
+    {
+      "name": "CI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CI.svg"
+    },
+    {
+      "name": "CK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CK.svg"
+    },
+    {
+      "name": "CL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CL.svg"
+    },
+    {
+      "name": "CM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CM.svg"
+    },
+    {
+      "name": "CN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CN.svg"
+    },
+    {
+      "name": "CO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CO.svg"
+    },
+    {
+      "name": "CP.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CP.svg"
+    },
+    {
+      "name": "CQ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CQ.svg"
+    },
+    {
+      "name": "CR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CR.svg"
+    },
+    {
+      "name": "CU.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CU.svg"
+    },
+    {
+      "name": "CV.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CV.svg"
+    },
+    {
+      "name": "CW.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CW.svg"
+    },
+    {
+      "name": "CX.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CX.svg"
+    },
+    {
+      "name": "CY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CY.svg"
+    },
+    {
+      "name": "CZ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/CZ.svg"
+    },
+    {
+      "name": "DE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/DE.svg"
+    },
+    {
+      "name": "DG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/DG.svg"
+    },
+    {
+      "name": "DJ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/DJ.svg"
+    },
+    {
+      "name": "DK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/DK.svg"
+    },
+    {
+      "name": "DM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/DM.svg"
+    },
+    {
+      "name": "DO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/DO.svg"
+    },
+    {
+      "name": "DZ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/DZ.svg"
+    },
+    {
+      "name": "EA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/EA.svg"
+    },
+    {
+      "name": "EC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/EC.svg"
+    },
+    {
+      "name": "EE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/EE.svg"
+    },
+    {
+      "name": "EG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/EG.svg"
+    },
+    {
+      "name": "EH.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/EH.svg"
+    },
+    {
+      "name": "ER.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/ER.svg"
+    },
+    {
+      "name": "ES.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/ES.svg"
+    },
+    {
+      "name": "ET.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/ET.svg"
+    },
+    {
+      "name": "EU.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/EU.svg"
+    },
+    {
+      "name": "FI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/FI.svg"
+    },
+    {
+      "name": "FJ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/FJ.svg"
+    },
+    {
+      "name": "FK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/FK.svg"
+    },
+    {
+      "name": "FM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/FM.svg"
+    },
+    {
+      "name": "FO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/FO.svg"
+    },
+    {
+      "name": "FR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/FR.svg"
+    },
+    {
+      "name": "GA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GA.svg"
+    },
+    {
+      "name": "GB-ENG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GB-ENG.svg"
+    },
+    {
+      "name": "GB-NIR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GB-NIR.svg"
+    },
+    {
+      "name": "GB-SCT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GB-SCT.svg"
+    },
+    {
+      "name": "GB-WLS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GB-WLS.svg"
+    },
+    {
+      "name": "GB.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GB.svg"
+    },
+    {
+      "name": "GD.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GD.svg"
+    },
+    {
+      "name": "GE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GE.svg"
+    },
+    {
+      "name": "GF.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GF.svg"
+    },
+    {
+      "name": "GG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GG.svg"
+    },
+    {
+      "name": "GH.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GH.svg"
+    },
+    {
+      "name": "GI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GI.svg"
+    },
+    {
+      "name": "GL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GL.svg"
+    },
+    {
+      "name": "GM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GM.svg"
+    },
+    {
+      "name": "GN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GN.svg"
+    },
+    {
+      "name": "GP.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GP.svg"
+    },
+    {
+      "name": "GQ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GQ.svg"
+    },
+    {
+      "name": "GR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GR.svg"
+    },
+    {
+      "name": "GS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GS.svg"
+    },
+    {
+      "name": "GT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GT.svg"
+    },
+    {
+      "name": "GU.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GU.svg"
+    },
+    {
+      "name": "GW.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GW.svg"
+    },
+    {
+      "name": "GY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/GY.svg"
+    },
+    {
+      "name": "HK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/HK.svg"
+    },
+    {
+      "name": "HM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/HM.svg"
+    },
+    {
+      "name": "HN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/HN.svg"
+    },
+    {
+      "name": "HR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/HR.svg"
+    },
+    {
+      "name": "HT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/HT.svg"
+    },
+    {
+      "name": "HU.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/HU.svg"
+    },
+    {
+      "name": "IC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/IC.svg"
+    },
+    {
+      "name": "ID.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/ID.svg"
+    },
+    {
+      "name": "IE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/IE.svg"
+    },
+    {
+      "name": "IL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/IL.svg"
+    },
+    {
+      "name": "IM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/IM.svg"
+    },
+    {
+      "name": "IN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/IN.svg"
+    },
+    {
+      "name": "IO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/IO.svg"
+    },
+    {
+      "name": "IQ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/IQ.svg"
+    },
+    {
+      "name": "IR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/IR.svg"
+    },
+    {
+      "name": "IS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/IS.svg"
+    },
+    {
+      "name": "IT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/IT.svg"
+    },
+    {
+      "name": "JE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/JE.svg"
+    },
+    {
+      "name": "JM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/JM.svg"
+    },
+    {
+      "name": "JO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/JO.svg"
+    },
+    {
+      "name": "JP.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/JP.svg"
+    },
+    {
+      "name": "KE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/KE.svg"
+    },
+    {
+      "name": "KG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/KG.svg"
+    },
+    {
+      "name": "KH.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/KH.svg"
+    },
+    {
+      "name": "KI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/KI.svg"
+    },
+    {
+      "name": "KM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/KM.svg"
+    },
+    {
+      "name": "KN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/KN.svg"
+    },
+    {
+      "name": "KP.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/KP.svg"
+    },
+    {
+      "name": "KR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/KR.svg"
+    },
+    {
+      "name": "KW.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/KW.svg"
+    },
+    {
+      "name": "KY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/KY.svg"
+    },
+    {
+      "name": "KZ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/KZ.svg"
+    },
+    {
+      "name": "LA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/LA.svg"
+    },
+    {
+      "name": "LB.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/LB.svg"
+    },
+    {
+      "name": "LC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/LC.svg"
+    },
+    {
+      "name": "LI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/LI.svg"
+    },
+    {
+      "name": "LK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/LK.svg"
+    },
+    {
+      "name": "LR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/LR.svg"
+    },
+    {
+      "name": "LS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/LS.svg"
+    },
+    {
+      "name": "LT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/LT.svg"
+    },
+    {
+      "name": "LU.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/LU.svg"
+    },
+    {
+      "name": "LV.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/LV.svg"
+    },
+    {
+      "name": "LY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/LY.svg"
+    },
+    {
+      "name": "MA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MA.svg"
+    },
+    {
+      "name": "MC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MC.svg"
+    },
+    {
+      "name": "MD.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MD.svg"
+    },
+    {
+      "name": "ME.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/ME.svg"
+    },
+    {
+      "name": "MF.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MF.svg"
+    },
+    {
+      "name": "MG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MG.svg"
+    },
+    {
+      "name": "MH.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MH.svg"
+    },
+    {
+      "name": "MK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MK.svg"
+    },
+    {
+      "name": "ML.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/ML.svg"
+    },
+    {
+      "name": "MM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MM.svg"
+    },
+    {
+      "name": "MN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MN.svg"
+    },
+    {
+      "name": "MO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MO.svg"
+    },
+    {
+      "name": "MP.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MP.svg"
+    },
+    {
+      "name": "MQ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MQ.svg"
+    },
+    {
+      "name": "MR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MR.svg"
+    },
+    {
+      "name": "MS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MS.svg"
+    },
+    {
+      "name": "MT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MT.svg"
+    },
+    {
+      "name": "MU.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MU.svg"
+    },
+    {
+      "name": "MV.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MV.svg"
+    },
+    {
+      "name": "MW.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MW.svg"
+    },
+    {
+      "name": "MX-AGU.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-AGU.svg"
+    },
+    {
+      "name": "MX-BCN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-BCN.svg"
+    },
+    {
+      "name": "MX-BCS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-BCS.svg"
+    },
+    {
+      "name": "MX-CAM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-CAM.svg"
+    },
+    {
+      "name": "MX-CHH.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-CHH.svg"
+    },
+    {
+      "name": "MX-CHP.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-CHP.svg"
+    },
+    {
+      "name": "MX-CMX.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-CMX.svg"
+    },
+    {
+      "name": "MX-COA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-COA.svg"
+    },
+    {
+      "name": "MX-COL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-COL.svg"
+    },
+    {
+      "name": "MX-DUR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-DUR.svg"
+    },
+    {
+      "name": "MX-GRO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-GRO.svg"
+    },
+    {
+      "name": "MX-GUA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-GUA.svg"
+    },
+    {
+      "name": "MX-HID.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-HID.svg"
+    },
+    {
+      "name": "MX-JAL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-JAL.svg"
+    },
+    {
+      "name": "MX-MEX.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-MEX.svg"
+    },
+    {
+      "name": "MX-MIC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-MIC.svg"
+    },
+    {
+      "name": "MX-MOR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-MOR.svg"
+    },
+    {
+      "name": "MX-NAY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-NAY.svg"
+    },
+    {
+      "name": "MX-NLE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-NLE.svg"
+    },
+    {
+      "name": "MX-OAX.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-OAX.svg"
+    },
+    {
+      "name": "MX-PUE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-PUE.svg"
+    },
+    {
+      "name": "MX-QUE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-QUE.svg"
+    },
+    {
+      "name": "MX-ROO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-ROO.svg"
+    },
+    {
+      "name": "MX-SIN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-SIN.svg"
+    },
+    {
+      "name": "MX-SLP.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-SLP.svg"
+    },
+    {
+      "name": "MX-SON.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-SON.svg"
+    },
+    {
+      "name": "MX-TAB.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-TAB.svg"
+    },
+    {
+      "name": "MX-TAM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-TAM.svg"
+    },
+    {
+      "name": "MX-TLA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-TLA.svg"
+    },
+    {
+      "name": "MX-VER.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-VER.svg"
+    },
+    {
+      "name": "MX-YUC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-YUC.svg"
+    },
+    {
+      "name": "MX-ZAC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX-ZAC.svg"
+    },
+    {
+      "name": "MX.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MX.svg"
+    },
+    {
+      "name": "MY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MY.svg"
+    },
+    {
+      "name": "MZ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/MZ.svg"
+    },
+    {
+      "name": "NA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/NA.svg"
+    },
+    {
+      "name": "NC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/NC.svg"
+    },
+    {
+      "name": "NE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/NE.svg"
+    },
+    {
+      "name": "NF.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/NF.svg"
+    },
+    {
+      "name": "NG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/NG.svg"
+    },
+    {
+      "name": "NI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/NI.svg"
+    },
+    {
+      "name": "NL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/NL.svg"
+    },
+    {
+      "name": "NO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/NO.svg"
+    },
+    {
+      "name": "NP.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/NP.svg"
+    },
+    {
+      "name": "NR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/NR.svg"
+    },
+    {
+      "name": "NU.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/NU.svg"
+    },
+    {
+      "name": "NZ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/NZ.svg"
+    },
+    {
+      "name": "OM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/OM.svg"
+    },
+    {
+      "name": "PA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PA.svg"
+    },
+    {
+      "name": "PE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PE.svg"
+    },
+    {
+      "name": "PF.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PF.svg"
+    },
+    {
+      "name": "PG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PG.svg"
+    },
+    {
+      "name": "PH.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PH.svg"
+    },
+    {
+      "name": "PK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PK.svg"
+    },
+    {
+      "name": "PL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PL.svg"
+    },
+    {
+      "name": "PM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PM.svg"
+    },
+    {
+      "name": "PN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PN.svg"
+    },
+    {
+      "name": "PR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PR.svg"
+    },
+    {
+      "name": "PS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PS.svg"
+    },
+    {
+      "name": "PT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PT.svg"
+    },
+    {
+      "name": "PW.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PW.svg"
+    },
+    {
+      "name": "PY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/PY.svg"
+    },
+    {
+      "name": "QA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/QA.svg"
+    },
+    {
+      "name": "RE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/RE.svg"
+    },
+    {
+      "name": "RO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/RO.svg"
+    },
+    {
+      "name": "RS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/RS.svg"
+    },
+    {
+      "name": "RU.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/RU.svg"
+    },
+    {
+      "name": "RW.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/RW.svg"
+    },
+    {
+      "name": "SA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SA.svg"
+    },
+    {
+      "name": "SB.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SB.svg"
+    },
+    {
+      "name": "SC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SC.svg"
+    },
+    {
+      "name": "SD.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SD.svg"
+    },
+    {
+      "name": "SE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SE.svg"
+    },
+    {
+      "name": "SG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SG.svg"
+    },
+    {
+      "name": "SH.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SH.svg"
+    },
+    {
+      "name": "SI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SI.svg"
+    },
+    {
+      "name": "SJ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SJ.svg"
+    },
+    {
+      "name": "SK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SK.svg"
+    },
+    {
+      "name": "SL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SL.svg"
+    },
+    {
+      "name": "SM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SM.svg"
+    },
+    {
+      "name": "SN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SN.svg"
+    },
+    {
+      "name": "SO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SO.svg"
+    },
+    {
+      "name": "SR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SR.svg"
+    },
+    {
+      "name": "SS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SS.svg"
+    },
+    {
+      "name": "ST.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/ST.svg"
+    },
+    {
+      "name": "SV.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SV.svg"
+    },
+    {
+      "name": "SX.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SX.svg"
+    },
+    {
+      "name": "SY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SY.svg"
+    },
+    {
+      "name": "SZ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/SZ.svg"
+    },
+    {
+      "name": "TA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TA.svg"
+    },
+    {
+      "name": "TC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TC.svg"
+    },
+    {
+      "name": "TD.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TD.svg"
+    },
+    {
+      "name": "TF.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TF.svg"
+    },
+    {
+      "name": "TG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TG.svg"
+    },
+    {
+      "name": "TH.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TH.svg"
+    },
+    {
+      "name": "TJ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TJ.svg"
+    },
+    {
+      "name": "TK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TK.svg"
+    },
+    {
+      "name": "TL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TL.svg"
+    },
+    {
+      "name": "TM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TM.svg"
+    },
+    {
+      "name": "TN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TN.svg"
+    },
+    {
+      "name": "TO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TO.svg"
+    },
+    {
+      "name": "TR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TR.svg"
+    },
+    {
+      "name": "TT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TT.svg"
+    },
+    {
+      "name": "TV.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TV.svg"
+    },
+    {
+      "name": "TW.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TW.svg"
+    },
+    {
+      "name": "TZ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/TZ.svg"
+    },
+    {
+      "name": "UA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/UA.svg"
+    },
+    {
+      "name": "UG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/UG.svg"
+    },
+    {
+      "name": "UM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/UM.svg"
+    },
+    {
+      "name": "UN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/UN.svg"
+    },
+    {
+      "name": "US-AK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-AK.svg"
+    },
+    {
+      "name": "US-AL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-AL.svg"
+    },
+    {
+      "name": "US-AR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-AR.svg"
+    },
+    {
+      "name": "US-AZ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-AZ.svg"
+    },
+    {
+      "name": "US-CA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-CA.svg"
+    },
+    {
+      "name": "US-CO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-CO.svg"
+    },
+    {
+      "name": "US-CT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-CT.svg"
+    },
+    {
+      "name": "US-DC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-DC.svg"
+    },
+    {
+      "name": "US-DE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-DE.svg"
+    },
+    {
+      "name": "US-FL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-FL.svg"
+    },
+    {
+      "name": "US-GA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-GA.svg"
+    },
+    {
+      "name": "US-HI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-HI.svg"
+    },
+    {
+      "name": "US-IA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-IA.svg"
+    },
+    {
+      "name": "US-ID.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-ID.svg"
+    },
+    {
+      "name": "US-IL.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-IL.svg"
+    },
+    {
+      "name": "US-IN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-IN.svg"
+    },
+    {
+      "name": "US-KS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-KS.svg"
+    },
+    {
+      "name": "US-KY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-KY.svg"
+    },
+    {
+      "name": "US-LA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-LA.svg"
+    },
+    {
+      "name": "US-MA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-MA.svg"
+    },
+    {
+      "name": "US-MD.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-MD.svg"
+    },
+    {
+      "name": "US-ME.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-ME.svg"
+    },
+    {
+      "name": "US-MI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-MI.svg"
+    },
+    {
+      "name": "US-MN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-MN.svg"
+    },
+    {
+      "name": "US-MO.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-MO.svg"
+    },
+    {
+      "name": "US-MS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-MS.svg"
+    },
+    {
+      "name": "US-MT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-MT.svg"
+    },
+    {
+      "name": "US-NC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-NC.svg"
+    },
+    {
+      "name": "US-ND.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-ND.svg"
+    },
+    {
+      "name": "US-NE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-NE.svg"
+    },
+    {
+      "name": "US-NH.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-NH.svg"
+    },
+    {
+      "name": "US-NJ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-NJ.svg"
+    },
+    {
+      "name": "US-NM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-NM.svg"
+    },
+    {
+      "name": "US-NV.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-NV.svg"
+    },
+    {
+      "name": "US-NY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-NY.svg"
+    },
+    {
+      "name": "US-OH.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-OH.svg"
+    },
+    {
+      "name": "US-OK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-OK.svg"
+    },
+    {
+      "name": "US-OR.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-OR.svg"
+    },
+    {
+      "name": "US-PA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-PA.svg"
+    },
+    {
+      "name": "US-RI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-RI.svg"
+    },
+    {
+      "name": "US-SC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-SC.svg"
+    },
+    {
+      "name": "US-SD.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-SD.svg"
+    },
+    {
+      "name": "US-TN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-TN.svg"
+    },
+    {
+      "name": "US-TX.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-TX.svg"
+    },
+    {
+      "name": "US-UT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-UT.svg"
+    },
+    {
+      "name": "US-VA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-VA.svg"
+    },
+    {
+      "name": "US-VT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-VT.svg"
+    },
+    {
+      "name": "US-WA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-WA.svg"
+    },
+    {
+      "name": "US-WI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-WI.svg"
+    },
+    {
+      "name": "US-WV.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-WV.svg"
+    },
+    {
+      "name": "US-WY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US-WY.svg"
+    },
+    {
+      "name": "US.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/US.svg"
+    },
+    {
+      "name": "UY.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/UY.svg"
+    },
+    {
+      "name": "UZ.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/UZ.svg"
+    },
+    {
+      "name": "VA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/VA.svg"
+    },
+    {
+      "name": "VC.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/VC.svg"
+    },
+    {
+      "name": "VE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/VE.svg"
+    },
+    {
+      "name": "VG.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/VG.svg"
+    },
+    {
+      "name": "VI.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/VI.svg"
+    },
+    {
+      "name": "VN.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/VN.svg"
+    },
+    {
+      "name": "VU.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/VU.svg"
+    },
+    {
+      "name": "WF.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/WF.svg"
+    },
+    {
+      "name": "WS.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/WS.svg"
+    },
+    {
+      "name": "XK.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/XK.svg"
+    },
+    {
+      "name": "YE.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/YE.svg"
+    },
+    {
+      "name": "YT.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/YT.svg"
+    },
+    {
+      "name": "ZA.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/ZA.svg"
+    },
+    {
+      "name": "ZM.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/ZM.svg"
+    },
+    {
+      "name": "ZW.svg",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/region-flags/ZW.svg"
+    }
+  ]
+}

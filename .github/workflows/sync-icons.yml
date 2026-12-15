@@ -1,0 +1,178 @@
+name: Sync icons
+
+on:
+  schedule:
+    # 每周一 04:17 UTC 同步一次上游图标源
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-icons
+  cancel-in-progress: false
+
+env:
+  # 本地补充图标（不来自上游镜像，文件名不含扩展名）：镜像删除时跳过，见 THIRD_PARTY_NOTICES.md
+  LOCAL_ICONS: "Clock LocalLAN"
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout Qure
+        uses: actions/checkout@v7
+
+      - name: Fetch upstream region-flags SVGs
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse \
+            https://github.com/googlefonts/noto-emoji.git /tmp/noto-emoji
+          git -C /tmp/noto-emoji sparse-checkout set third_party/region-flags/svg
+          echo "NOTO_SHA=$(git -C /tmp/noto-emoji rev-parse HEAD)" >> "$GITHUB_ENV"
+
+      - name: Fetch upstream Qure Style assets
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse \
+            https://github.com/aaANDkk/Qure_Style_SVG.git /tmp/qure-style
+          git -C /tmp/qure-style sparse-checkout set icon/svg/common icon/png/common licenses
+          echo "STYLE_SHA=$(git -C /tmp/qure-style rev-parse HEAD)" >> "$GITHUB_ENV"
+
+      - name: Mirror SVGs into IconSet/region-flags
+        run: |
+          src=/tmp/noto-emoji/third_party/region-flags/svg
+          dst=IconSet/region-flags
+
+          count=$(find "$src" -maxdepth 1 -name '*.svg' -type f | wc -l)
+          echo "upstream svg count: $count"
+          if [ "$count" -eq 0 ]; then
+            echo "::error::No SVGs found in upstream $src — source layout may have changed"
+            exit 1
+          fi
+
+          mkdir -p "$dst"
+          # 删除上游已移除的文件（镜像语义，仅管理 *.svg）
+          removed=0
+          for f in "$dst"/*.svg; do
+            [ -e "$f" ] || continue
+            if [ ! -f "$src/$(basename "$f")" ]; then
+              rm -f "$f"
+              removed=$((removed + 1))
+            fi
+          done
+          cp -f "$src"/*.svg "$dst"/
+          echo "NOTO_COUNT=$count" >> "$GITHUB_ENV"
+          echo "NOTO_REMOVED=$removed" >> "$GITHUB_ENV"
+
+      - name: Mirror SVGs into IconSet/Color/svg
+        run: |
+          src=/tmp/qure-style/icon/svg/common
+          dst=IconSet/Color/svg
+
+          count=$(find "$src" -maxdepth 1 -name '*.svg' -type f | wc -l)
+          echo "upstream svg count: $count"
+          if [ "$count" -eq 0 ]; then
+            echo "::error::No SVGs found in upstream $src — source layout may have changed"
+            exit 1
+          fi
+
+          mkdir -p "$dst"
+          # 删除上游已移除的文件（镜像语义，仅管理 *.svg；本地补充图标除外）
+          removed=0
+          for f in "$dst"/*.svg; do
+            [ -e "$f" ] || continue
+            case " $LOCAL_ICONS " in *" $(basename "$f" .svg) "*) continue ;; esac
+            if [ ! -f "$src/$(basename "$f")" ]; then
+              rm -f "$f"
+              removed=$((removed + 1))
+            fi
+          done
+          cp -f "$src"/*.svg "$dst"/
+          echo "STYLE_SVG_COUNT=$count" >> "$GITHUB_ENV"
+          echo "STYLE_SVG_REMOVED=$removed" >> "$GITHUB_ENV"
+
+      - name: Mirror PNGs into IconSet/Color/png
+        run: |
+          src=/tmp/qure-style/icon/png/common
+          dst=IconSet/Color/png
+
+          count=$(find "$src" -maxdepth 1 -name '*.png' -type f | wc -l)
+          echo "upstream png count: $count"
+          if [ "$count" -eq 0 ]; then
+            echo "::error::No PNGs found in upstream $src — source layout may have changed"
+            exit 1
+          fi
+
+          mkdir -p "$dst"
+          # 删除上游已移除的文件（镜像语义，仅管理 *.png；本地补充图标除外）
+          removed=0
+          for f in "$dst"/*.png; do
+            [ -e "$f" ] || continue
+            case " $LOCAL_ICONS " in *" $(basename "$f" .png) "*) continue ;; esac
+            if [ ! -f "$src/$(basename "$f")" ]; then
+              rm -f "$f"
+              removed=$((removed + 1))
+            fi
+          done
+          cp -f "$src"/*.png "$dst"/
+          echo "STYLE_PNG_COUNT=$count" >> "$GITHUB_ENV"
+          echo "STYLE_PNG_REMOVED=$removed" >> "$GITHUB_ENV"
+
+      - name: Mirror license texts and notices
+        run: |
+          dst=licenses
+          # 本地补充图标（LOCAL_ICONS）的许可文本：上游 licenses/ 不含，重建后放回
+          local_licenses=$(mktemp -d)
+          for f in "$dst"/noto-emoji-2D-*; do
+            if [ -e "$f" ]; then cp -f "$f" "$local_licenses"/; fi
+          done
+          rm -rf "$dst"
+          mkdir -p "$dst"
+          cp -f /tmp/qure-style/licenses/* "$dst"/
+          git -C /tmp/qure-style show HEAD:THIRD_PARTY_NOTICES.md > "$dst/Qure_Style_SVG-THIRD_PARTY_NOTICES.md"
+          git -C /tmp/noto-emoji show HEAD:third_party/region-flags/LICENSE > "$dst/region-flags-LICENSE.txt"
+          for f in "$local_licenses"/*; do
+            if [ -e "$f" ]; then cp -f "$f" "$dst"/; fi
+          done
+          rm -rf "$local_licenses"
+          ls -1 "$dst"
+
+      - name: Regenerate gallery JSONs
+        run: python3 .github/scripts/generate-galleries.py
+
+      - name: Install preview generator dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+          python3 -m pip install --disable-pip-version-check pillow playwright
+          python3 -m playwright install --with-deps chromium
+
+      - name: Regenerate gallery previews
+        run: python3 .github/scripts/generate-previews.py
+
+      - name: Summary
+        run: |
+          {
+            echo "## Sync icons"
+            echo ""
+            echo "- region-flags: googlefonts/noto-emoji@${NOTO_SHA:0:7} — synced $NOTO_COUNT files, removed stale: $NOTO_REMOVED"
+            echo "- Color/svg: aaANDkk/Qure_Style_SVG@${STYLE_SHA:0:7} — synced $STYLE_SVG_COUNT files, removed stale: $STYLE_SVG_REMOVED"
+            echo "- Color/png: aaANDkk/Qure_Style_SVG@${STYLE_SHA:0:7} — synced $STYLE_PNG_COUNT files, removed stale: $STYLE_PNG_REMOVED"
+            echo "- galleries: Gallery/*.json regenerated from synced directories"
+            echo "- previews: Gallery/QureColor_Preview.png, QureColor-Svg_Preview.png, QureRegionFlags_Preview.png regenerated from gallery JSONs"
+            echo "- licenses: Qure_Style_SVG licenses/ + THIRD_PARTY_NOTICES.md and noto-emoji region-flags LICENSE mirrored"
+            echo "- local supplements: $LOCAL_ICONS kept (not from upstream), their licenses/ texts preserved"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit and push if changed
+        run: |
+          if [ -z "$(git status --porcelain -- IconSet/region-flags IconSet/Color/svg IconSet/Color/png Gallery licenses)" ]; then
+            echo "No changes to sync."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add IconSet/region-flags IconSet/Color/svg IconSet/Color/png Gallery licenses
+          git commit -m "chore(icons): sync from googlefonts/noto-emoji@${NOTO_SHA:0:7} and aaANDkk/Qure_Style_SVG@${STYLE_SHA:0:7}, regenerate galleries"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
