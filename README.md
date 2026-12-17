@@ -38,6 +38,8 @@ https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/<图标
 | `IconSet/region-flags` | [googlefonts/noto-emoji](https://github.com/googlefonts/noto-emoji) 的 `third_party/region-flags/svg` |
 | `licenses/` | 上述上游的 `licenses/`、`THIRD_PARTY_NOTICES.md` 与 `third_party/region-flags/LICENSE` |
 
+同步后由 [complete-viewbox.py](.github/scripts/complete-viewbox.py) 为 `IconSet/region-flags` 中缺少 `viewBox` 的旗帜按 `width`/`height` 补全等值 viewBox（坐标系与渲染结果不变，仅使图标可随容器缩放）。
+
 `Gallery/` 下的订阅 JSON 由 [generate-galleries.py](.github/scripts/generate-galleries.py) 依据目录内容生成，各列表预览图由 [generate-previews.py](.github/scripts/generate-previews.py) 依据订阅 JSON 生成，无需手动维护。
 
 少数图标不属于上游镜像，而是本地补充（文件名登记在 [sync-icons](.github/workflows/sync-icons.yml) 的 `LOCAL_ICONS`，同步时保留）：`Clock`（⏰ 时间校准）、`LocalLAN`（🕸️ 局域网服务）与 `AI-Oversea`（🤖 AI-Oversea），取自 noto-emoji 的 2D emoji 资源，来源与许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

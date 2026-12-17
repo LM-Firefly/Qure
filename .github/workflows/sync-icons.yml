@@ -65,6 +65,9 @@ jobs:
           echo "NOTO_COUNT=$count" >> "$GITHUB_ENV"
           echo "NOTO_REMOVED=$removed" >> "$GITHUB_ENV"
 
+      - name: Complete region-flags viewBox
+        run: python3 .github/scripts/complete-viewbox.py
+
       - name: Mirror SVGs into IconSet/Color/svg
         run: |
           src=/tmp/qure-style/icon/svg/common
@@ -157,6 +160,7 @@ jobs:
             echo "## Sync icons"
             echo ""
             echo "- region-flags: googlefonts/noto-emoji@${NOTO_SHA:0:7} — synced $NOTO_COUNT files, removed stale: $NOTO_REMOVED"
+            echo "- region-flags viewBox: completed from width/height where upstream omits it"
             echo "- Color/svg: aaANDkk/Qure_Style_SVG@${STYLE_SHA:0:7} — synced $STYLE_SVG_COUNT files, removed stale: $STYLE_SVG_REMOVED"
             echo "- Color/png: aaANDkk/Qure_Style_SVG@${STYLE_SHA:0:7} — synced $STYLE_PNG_COUNT files, removed stale: $STYLE_PNG_REMOVED"
             echo "- galleries: Gallery/*.json regenerated from synced directories"
