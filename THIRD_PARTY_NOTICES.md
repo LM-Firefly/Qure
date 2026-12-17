@@ -17,6 +17,7 @@ Qure 图标库以资源共享与学习交流为目的分发，请勿用于商业
 | --- | --- | --- |
 | `IconSet/Color/png/Clock.png`、`IconSet/Color/svg/Clock.svg` | 「⏰ 时间校准」策略组 | [googlefonts/noto-emoji](https://github.com/googlefonts/noto-emoji) 的 `2D/png/512/emoji_u23f0.png`、`2D/svg/emoji_u23f0.svg`（⏰ U+23F0） |
 | `IconSet/Color/png/LocalLAN.png`、`IconSet/Color/svg/LocalLAN.svg` | 「🕸️ 局域网服务」策略组 | 同上，`emoji_u1f578`（🕸️ U+1F578） |
+| `IconSet/Color/png/AI-Oversea.png`、`IconSet/Color/svg/AI-Oversea.svg` | 「🤖 AI-Oversea」策略组 | 同上，`emoji_u1f916`（🤖 U+1F916） |
 
 PNG 统一缩放为图标包标准的 288×288 画布，SVG 原样复制。
 

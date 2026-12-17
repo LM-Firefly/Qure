@@ -15,7 +15,7 @@ concurrency:
 
 env:
   # 本地补充图标（不来自上游镜像，文件名不含扩展名）：镜像删除时跳过，见 THIRD_PARTY_NOTICES.md
-  LOCAL_ICONS: "Clock LocalLAN"
+  LOCAL_ICONS: "Clock LocalLAN AI-Oversea"
 
 jobs:
   sync:

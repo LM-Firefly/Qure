@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/LM-Firefly/Qure/main/IconSet/Color/png/<图标
 
 `Gallery/` 下的订阅 JSON 由 [generate-galleries.py](.github/scripts/generate-galleries.py) 依据目录内容生成，各列表预览图由 [generate-previews.py](.github/scripts/generate-previews.py) 依据订阅 JSON 生成，无需手动维护。
 
-少数图标不属于上游镜像，而是本地补充（文件名登记在 [sync-icons](.github/workflows/sync-icons.yml) 的 `LOCAL_ICONS`，同步时保留）：`Clock`（⏰ 时间校准）与 `LocalLAN`（🕸️ 局域网服务），取自 noto-emoji 的 2D emoji 资源，来源与许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+少数图标不属于上游镜像，而是本地补充（文件名登记在 [sync-icons](.github/workflows/sync-icons.yml) 的 `LOCAL_ICONS`，同步时保留）：`Clock`（⏰ 时间校准）、`LocalLAN`（🕸️ 局域网服务）与 `AI-Oversea`（🤖 AI-Oversea），取自 noto-emoji 的 2D emoji 资源，来源与许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ## 效果预览
 
